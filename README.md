@@ -1,16 +1,24 @@
-## Hi there 👋
+### Hallo, ich bin Himani 👋
 
-<!--
-**himanisuthar-ai/himanisuthar-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT-Absolventin (Bachelor of Computer Applications) aus Teltow bei Berlin. Ich interessiere mich für praktische KI-Anwendungen und baue kleine Werkzeuge für Büroalltag und Deutschlernen.
 
-Here are some ideas to get you started:
+*IT graduate (BCA) based near Berlin. I build small, practical AI tools for office work and language learning.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Ich suche** eine Einstiegsstelle in der IT, z. B. im IT-Support, in der Datenpflege oder in einem Team, das KI-Werkzeuge einführt.
+
+#### Projekte
+
+| Projekt | Was es macht | Demo |
+|---|---|---|
+| [Stellenanzeigen-Analyzer](https://github.com/himanisuthar-ai/stellenanzeigen-analyzer) | Analysiert deutsche Stellenanzeigen und vergleicht sie mit dem eigenen Profil | [Live](https://himanisuthar-ai.github.io/stellenanzeigen-analyzer/) |
+| [Deutsch-Lernhelfer](https://github.com/himanisuthar-ai/deutsch-lernhelfer) | IT-Wortschatz mit Artikel-Quiz, Karteikarten und KI-Satzkorrektur | [Live](https://himanisuthar-ai.github.io/deutsch-lernhelfer/) |
+| [Text-Zusammenfasser](https://github.com/himanisuthar-ai/text-zusammenfasser) | Fasst Texte zusammen, findet Fristen, erklärt Briefe in einfacher Sprache | [Live](https://himanisuthar-ai.github.io/text-zusammenfasser/) |
+
+#### Kenntnisse
+Python · Java · JavaScript · HTML/CSS · SQL (MySQL) · Excel · Microsoft 365 · ChatGPT · Claude · Copilot · Prompt Engineering
+
+#### Sprachen
+Hindi (Muttersprache) · Englisch (fließend) · Deutsch (B1, lerne weiter)
+
+#### Kontakt
+🌐 [himanisuthar-ai.github.io](https://himanisuthar-ai.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/himanisuthar-it) · ✉️ himanisuthar.work@gmail.com
